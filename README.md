@@ -33,3 +33,5 @@ Provides the GB200 NVL72 dry-only cooling feasibility package, thermal and hydra
 **Connection contract:** A versioned document adapter indexes approved package content with page, revision, assumption, and source metadata.
 
 The central integration guide and module inventory are maintained in the [AI Reliability & Operations Framework](https://github.com/Slangy0-AFK/AI-Reliability-Operations-Framework). Each repository retains its own source, version history, and release process.
+
+**Runtime handoff:** The coordinator consumes approved engineering documents through a versioned document adapter that retains page numbers, revisions, assumptions, and source references.
