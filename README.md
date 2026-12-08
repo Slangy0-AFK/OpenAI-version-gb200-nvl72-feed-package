@@ -23,3 +23,13 @@ If you are a mechanical, electrical, or controls engineer, I want your feedback.
 
 ## LinkedIn
 [Post | LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7527447276982730752/)
+
+## Integration with the AI Reliability & Operations Framework
+
+**System role:** Data-center engineering reference.
+
+Provides the GB200 NVL72 dry-only cooling feasibility package, thermal and hydraulic calculations, operating assumptions, risk analysis, and engineering review requirements.
+
+**Connection contract:** A versioned document adapter indexes approved package content with page, revision, assumption, and source metadata.
+
+The central integration guide and module inventory are maintained in the [AI Reliability & Operations Framework](https://github.com/Slangy0-AFK/AI-Reliability-Operations-Framework). Each repository retains its own source, version history, and release process.
