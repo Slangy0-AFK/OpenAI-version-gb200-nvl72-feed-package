@@ -6,7 +6,7 @@ A 112-page pre-IFC engineering package and independent red-team audit for a 1 MW
 ## What's inside?
 
 - **Part 1 (Pages 3-103):** The full engineering package. Thermal and hydraulic calculations, an 8,760-hour dry-only feasibility model across four synthetic climates, a hydraulic network model with pump selection, a 25-item FMEA, a preliminary equipment schedule with verified part numbers, a sequence of operations, I/O groups, and a 17-alarm cause-and-effect matrix.
-- **Part 2 (Pages 104-112):** An independent red-team audit. This section concludes that the project is **not ready for construction** and lists the exact open items (OEM ICD, site weather, certified vendor selections) that must be closed before procurement.
+- **Part 2 (Pages 104-112):** An independent red-team audit. This section identifies the engineering verification gates for the next design stage: OEM interface documentation, site weather data, and certified vendor selections.
 
 ## Key Findings
 
@@ -16,7 +16,7 @@ A 112-page pre-IFC engineering package and independent red-team audit for a 1 MW
 4. **Passive piping is the dominant remaining downtime risk** (62% of baseline downtime in the FMEA), not the pumps or CDUs.
 
 ## Status
-**Pre-IFC / Not for Construction.** This is not stamped engineering. No professional engineer has sealed this document. Every site-specific value is marked `[OPEN]` or `[ASSUMPTION]`. An Engineer of Record must verify all values before any purchase order is released.
+**Status: Pre-IFC feasibility and engineering review package.** Site-specific inputs are identified as `[OPEN]` or `[ASSUMPTION]`. The next design stage is completion of OEM, site, vendor, and Engineer of Record verification.
 
 ## Feedback Welcome
 If you are a mechanical, electrical, or controls engineer, I want your feedback. Where does this model break in the real world? What missing analysis (water hammer, acoustics, harmonics, fire interaction) would you require before issuing this for construction?
